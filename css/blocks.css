@@ -1,0 +1,122 @@
+/* Kirby-ready content blocks */
+
+.block {
+  margin-bottom: var(--space-2xl);
+}
+
+.block--heading h2,
+.block--heading h3 {
+  margin-bottom: var(--space-sm);
+}
+
+.block--heading .block__num {
+  font-family: var(--font-display);
+  color: var(--color-magenta);
+  font-size: var(--text-3xl);
+  line-height: 1;
+  display: block;
+}
+
+.block--text {
+  max-width: 42rem;
+}
+
+.block--image figcaption {
+  font-size: var(--text-sm);
+  margin-top: var(--space-sm);
+  font-style: italic;
+}
+
+.frame-arch {
+  border: var(--border-ink);
+  border-radius: 50% 50% 12% 12% / 35% 35% 8% 8%;
+  overflow: hidden;
+  box-shadow: var(--shadow-sticker);
+}
+
+.frame-polaroid {
+  background: #fff;
+  border: var(--border-ink);
+  padding: var(--space-sm) var(--space-sm) var(--space-xl);
+  box-shadow: var(--shadow-sticker);
+  max-width: 22rem;
+  transform: rotate(-2deg);
+}
+
+.frame-polaroid img {
+  width: 100%;
+  display: block;
+}
+
+.block--planned {
+  border: 3px dashed var(--color-ink);
+  padding: var(--space-xl);
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--color-paper),
+    var(--color-paper) 8px,
+    rgba(28, 29, 79, 0.04) 8px,
+    rgba(28, 29, 79, 0.04) 16px
+  );
+  position: relative;
+}
+
+.block--planned .sticker {
+  position: absolute;
+  top: -0.75rem;
+  right: var(--space-lg);
+}
+
+.journey-compare {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+@media (min-width: 640px) {
+  .journey-compare {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.journey-compare__col {
+  border: var(--border-ink);
+  padding: var(--space-lg);
+  background: #fff;
+  box-shadow: var(--shadow-sticker-sm);
+}
+
+.journey-compare__col--highlight {
+  background: var(--color-green);
+}
+
+.callout--warning {
+  background: var(--color-orange);
+}
+
+.callout--info {
+  background: var(--color-cyan);
+  color: #fff;
+}
+
+.callout--info a {
+  color: #fff;
+}
+
+.callout--tip {
+  background: var(--color-green);
+}
+
+/* Reuse block namespace on existing patterns */
+.block .steps,
+.block .route-cards,
+.block .mode-list,
+.block .fare-table-wrap,
+.block .dart-diagram,
+.block .resource-groups,
+.block .pullquote,
+.block .callout,
+.block .ticket,
+.block .faq__list,
+.block .split {
+  margin-top: 0;
+}

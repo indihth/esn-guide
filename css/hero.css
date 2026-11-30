@@ -1,0 +1,223 @@
+/* Layered editorial hero */
+
+.hero-layered {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-dark-blue);
+  border-bottom: var(--border-ink);
+  min-height: clamp(28rem, 70vh, 42rem);
+}
+
+.hero-layered__halftone {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 6px 6px;
+  pointer-events: none;
+}
+
+.hero-layered__stack {
+  display: grid;
+  grid-template-areas: "stack";
+  align-items: end;
+  min-height: inherit;
+  padding: var(--space-3xl) var(--space-xl) var(--space-2xl);
+  max-width: 90rem;
+  margin-inline: auto;
+}
+
+.hero-layered__stack > * {
+  grid-area: stack;
+}
+
+.hero-layered__title-fill {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 14vw, 14rem);
+  line-height: 0.82;
+  text-transform: uppercase;
+  color: var(--color-paper);
+  margin: 0;
+  align-self: center;
+  justify-self: start;
+  z-index: 1;
+  max-width: 100%;
+  word-break: break-word;
+}
+
+.hero-layered__title-outline {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 14vw, 14rem);
+  line-height: 0.82;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(251, 243, 228, 0.35);
+  margin: 0;
+  align-self: center;
+  justify-self: start;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.hero-layered__photo {
+  position: absolute;
+  border: var(--border-ink);
+  box-shadow: var(--shadow-sticker);
+  overflow: hidden;
+  z-index: 2;
+}
+
+.hero-layered__photo--arch {
+  width: min(32vw, 18rem);
+  aspect-ratio: 4 / 5;
+  border-radius: 50% 50% 12% 12% / 35% 35% 8% 8%;
+  left: 38%;
+  top: 18%;
+  transform: rotate(-6deg);
+}
+
+.hero-layered__photo--polaroid {
+  width: min(28vw, 14rem);
+  aspect-ratio: 1;
+  background: #fff;
+  padding: var(--space-sm) var(--space-sm) var(--space-xl);
+  right: 8%;
+  top: 22%;
+  transform: rotate(8deg);
+}
+
+.hero-layered__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-layered__photo--polaroid img {
+  aspect-ratio: 1;
+  height: auto;
+}
+
+.hero-layered__cutout {
+  position: absolute;
+  right: 12%;
+  bottom: 0;
+  width: min(40vw, 16rem);
+  z-index: 5;
+  pointer-events: none;
+  filter: drop-shadow(8px 8px 0 var(--color-ink));
+}
+
+.hero-layered__front {
+  position: relative;
+  z-index: 6;
+  max-width: 28rem;
+  padding-bottom: var(--space-xl);
+  color: #fff;
+}
+
+.hero-layered__front .eyebrow {
+  color: var(--color-cyan);
+}
+
+.hero-layered__front h2 {
+  color: #fff;
+  font-size: var(--text-2xl);
+  margin-bottom: var(--space-md);
+}
+
+.hero-layered__front p {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.hero-layered__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.hero-layered__stickers {
+  position: absolute;
+  top: var(--space-lg);
+  right: var(--space-xl);
+  z-index: 7;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  align-items: flex-end;
+}
+
+.hero-ticker {
+  overflow: hidden;
+  background: var(--color-magenta);
+  color: #fff;
+  border-block: var(--border-ink);
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.hero-ticker__track {
+  display: flex;
+  gap: var(--space-2xl);
+  width: max-content;
+  padding: var(--space-sm) var(--space-lg);
+  animation: ticker-scroll 28s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-ticker__track {
+    animation: none;
+    flex-wrap: wrap;
+    width: auto;
+    justify-content: center;
+  }
+}
+
+@keyframes ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.hero-ticker span::before {
+  content: "★ ";
+  opacity: 0.7;
+}
+
+@media (max-width: 959px) {
+  .hero-layered__photo--arch {
+    left: auto;
+    right: 5%;
+    top: 8%;
+    width: 42vw;
+    opacity: 0.85;
+  }
+
+  .hero-layered__photo--polaroid {
+    display: none;
+  }
+
+  .hero-layered__cutout {
+    width: 46vw;
+    right: 0;
+    opacity: 0.95;
+  }
+
+  .hero-layered__title-fill,
+  .hero-layered__title-outline {
+    font-size: clamp(2.75rem, 16vw, 5rem);
+    align-self: start;
+    padding-top: var(--space-2xl);
+  }
+
+  .hero-layered__stickers {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: var(--space-lg);
+  }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Block pattern library | ESN IADT Global</title>
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/blocks.css" />
+    <link rel="stylesheet" href="css/guide.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead__bar">
+        <a class="masthead__logo" href="index.html"><img src="assets/logos/web-IE-IADT-ESN-colour-black.png" alt="ESN IADT Global" width="288" height="160" /></a>
+      </div>
+    </header>
+    <main class="container section">
+      <h1>Block pattern library</h1>
+      <p>Kirby block types and fields used in the newcomer guide.</p>
+      <div class="guide-layout" style="display:block">
+        <nav class="blocks-catalog__nav" aria-label="Blocks">
+          <ul class="link-list">
+            <li><a href="#heading">heading</a></li>
+            <li><a href="#text">text</a></li>
+            <li><a href="#video">video</a></li>
+            <li><a href="#resource-list">resource-list</a></li>
+            <li><a href="#steps">steps</a></li>
+            <li><a href="#callout">callout</a></li>
+            <li><a href="#planned">planned</a></li>
+            <li><a href="#journey-compare">journey-compare</a></li>
+          </ul>
+        </nav>
+
+        <article class="blocks-catalog__example" id="heading">
+          <h2>block--heading</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Fields</dt><dd>number, level (h2/h3), text</dd>
+          </dl>
+          <section class="block block--heading"><span class="block__num">01</span><h2>Example heading</h2></section>
+        </article>
+
+        <article class="blocks-catalog__example" id="text">
+          <h2>block--text</h2>
+          <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>body (kirbytext)</dd></dl>
+          <section class="block block--text"><p>Short intro before resources.</p></section>
+        </article>
+
+        <article class="blocks-catalog__example" id="video">
+          <h2>block--video</h2>
+          <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>youtube_id, start_seconds, title</dd></dl>
+          <div class="video-facade block" data-video-facade data-youtube-id="z0k8zItYJI4">
+            <img src="https://i.ytimg.com/vi/z0k8zItYJI4/hqdefault.jpg" alt="" width="480" height="360" />
+            <button type="button" class="video-facade__play">Play</button>
+          </div>
+        </article>
+
+        <article class="blocks-catalog__example" id="resource-list">
+          <h2>block--resource-list</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Fields</dt>
+            <dd>resources structure (type, title, url, summary, needs, note, featured, youtube_id, start)</dd>
+          </dl>
+          <p class="text-muted">See <a href="transport.html">transport.html</a> for full resource-index pattern.</p>
+        </article>
+
+        <article class="blocks-catalog__example" id="steps">
+          <h2>block--steps</h2>
+          <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>steps structure (title, text)</dd></dl>
+          <ol class="steps block"><li class="steps__item"><div><h3 class="steps__title">Step</h3><p>Detail</p></div></li></ol>
+        </article>
+
+        <article class="blocks-catalog__example" id="callout">
+          <h2>block--callout</h2>
+          <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>variant (tip|warning|info), title, text</dd></dl>
+          <div class="callout callout--warning block block--callout"><h3 class="callout__title">Warning</h3><p>Example callout body.</p></div>
+        </article>
+
+        <article class="blocks-catalog__example" id="planned">
+          <h2>block--planned</h2>
+          <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>title, items list</dd></dl>
+          <section class="block block--planned"><span class="badge badge--pill">Filming soon</span><h3>Coming resource</h3><p>Description of what ESN will add.</p></section>
+        </article>
+
+        <article class="blocks-catalog__example" id="journey-compare">
+          <h2>block--journey-compare</h2>
+          <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>columns structure (mode, from, time, price, tip, link)</dd></dl>
+          <div class="journey-compare block">
+            <div class="journey-compare__col"><h3>Option A</h3><p>Placeholder</p></div>
+            <div class="journey-compare__col journey-compare__col--highlight"><h3>Option B</h3><p>Placeholder</p></div>
+          </div>
+        </article>
+      </div>
+    </main>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
