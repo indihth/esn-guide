@@ -8,7 +8,7 @@ alwaysApply: false
 
 Full reference: [docs/ui-rules.md](../../docs/ui-rules.md)
 
-**Voice:** Paper field, ink borders, display headings, student-guide tone. **Not** the Sapphic field-file demos (`guide-index-sapphic.css`, index demo pages).
+**Voice:** Paper field, ink borders, display headings, student-guide tone. **Not** the Sapphic field-file demos (`guide-index-sapphic.css`, `travel-sapphic.css`, `index-sapphic.html`, `transport-sapphic.html`, other index demo pages).
 
 ## Sticker shadows (`--shadow-sticker`, `--shadow-sticker-sm`)
 

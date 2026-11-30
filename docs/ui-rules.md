@@ -1,6 +1,6 @@
 # ESN IADT Global — UI rules
 
-These rules describe the **default** site voice: retro editorial guide on paper. They do **not** apply to Sapphic Bar index demos (`guide-index.css`, `guide-index-sapphic.css`, `transport-index.html`, `guide-galway-sapphic.html`). Those pages are a deliberate field-file variant.
+These rules describe the **default** site voice: retro editorial guide on paper. They do **not** apply to Sapphic Bar index demos (`guide-index.css`, `guide-index-sapphic.css`, `travel-sapphic.css`, `transport-index.html`, `transport-sapphic.html`, `index-sapphic.html`, `guide-galway-sapphic.html`). Those pages are a deliberate field-file variant.
 
 ## Foundations
 
