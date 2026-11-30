@@ -3,111 +3,245 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Dublin to Galway | ESN IADT Global</title>
+    <title>Beyond Dublin | ESN IADT Global</title>
     <link rel="stylesheet" href="css/tokens.css" />
     <link rel="stylesheet" href="css/base.css" />
     <link rel="stylesheet" href="css/components.css" />
     <link rel="stylesheet" href="css/blocks.css" />
     <link rel="stylesheet" href="css/guide.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/guide-index.css" />
   </head>
-  <body>
+  <body class="page-beyond">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="masthead">
-      <div class="masthead__edition">Beyond Dublin &middot; Galway</div>
+      <div class="masthead__edition">Beyond Dublin &middot; Weekend trips</div>
       <div class="masthead__bar">
         <a class="masthead__logo" href="index.html"><img src="assets/logos/web-IE-IADT-ESN-colour-black.png" alt="ESN IADT Global" width="288" height="160" /></a>
         <div class="masthead__nav-wrap">
           <button type="button" class="masthead__toggle" data-nav-toggle aria-expanded="false">Menu</button>
-          <nav><ul class="masthead__nav"><li><a href="transport.html">Transport</a></li><li><a href="guide-galway.html" aria-current="page">Galway</a></li></ul></nav>
+          <nav aria-label="Main">
+            <ul class="masthead__nav">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="transport.html">Transport</a></li>
+              <li><a href="campus.html">Campus</a></li>
+              <li><a href="guide-galway.html" aria-current="page">Beyond Dublin</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="masthead__cta"><a class="btn btn--secondary" href="https://www.esn.org">Ask a buddy</a></div>
+      </div>
+      <div class="masthead__drawer" data-nav-drawer hidden>
+        <div class="masthead__drawer-panel">
+          <ul class="masthead__nav">
+            <li><a href="index.html" data-close-nav>Home</a></li>
+            <li><a href="transport.html" data-close-nav>Transport</a></li>
+            <li><a href="campus.html" data-close-nav>Campus</a></li>
+            <li><a href="guide-galway.html">Beyond Dublin</a></li>
+          </ul>
         </div>
       </div>
-      <div class="masthead__drawer" data-nav-drawer hidden></div>
     </header>
 
-    <main id="main" class="container guide-layout">
-      <header class="guide-header">
-        <div>
-          <p class="eyebrow">Beyond Dublin</p>
-          <h1 class="display" style="font-size:var(--text-3xl)">Dublin &rarr; Galway</h1>
-          <p>Weekend on the west coast. Compare train and bus, book ahead for student deals when you can.</p>
-          <p class="text-muted">Placeholder copy&mdash;confirm times and prices before you travel.</p>
-        </div>
-        <figure class="guide-header__image"><img src="assets/img/galway.jpg" alt="Colourful street in Galway" width="1200" height="750" /></figure>
-      </header>
-
-      <aside class="guide-aside">
-        <details open><summary>On this page</summary>
-          <ul class="guide-aside__nav">
-            <li><a href="#compare">Train vs bus</a></li>
-            <li><a href="#tips">Tips</a></li>
-            <li><a href="#related">More trips</a></li>
-          </ul>
-        </details>
-      </aside>
-
-      <div class="guide-main">
-        <section class="block block--journey-compare" id="compare">
-          <h2>Train vs bus</h2>
-          <div class="journey-compare">
-            <article class="journey-compare__col journey-compare__col--highlight">
-              <h3>Irish Rail</h3>
-              <ul>
-                <li><strong>From:</strong> Heuston Station</li>
-                <li><strong>Time:</strong> ~2 h 15&ndash;2 h 30</li>
-                <li><strong>Price:</strong> ~&euro;15&ndash;25 online</li>
-                <li><strong>Tip:</strong> Book early for cheaper off-peak</li>
-              </ul>
-              <p><a href="https://www.irishrail.ie" rel="noopener noreferrer">irishrail.ie</a></p>
-            </article>
-            <article class="journey-compare__col">
-              <h3>Coach</h3>
-              <ul>
-                <li><strong>From:</strong> City centre / airport coaches</li>
-                <li><strong>Time:</strong> ~2 h 30&ndash;3 h</li>
-                <li><strong>Price:</strong> ~&euro;10&ndash;20 online</li>
-                <li><strong>Tip:</strong> Often cheaper if you book online</li>
-              </ul>
-              <p><a href="https://www.citylink.ie" rel="noopener noreferrer">citylink.ie</a> &middot; <a href="https://www.gobus.ie" rel="noopener noreferrer">GoBus</a></p>
-            </article>
+    <main id="main" class="guide-page">
+      <section class="hero-layered hero-layered--chapter" aria-labelledby="chapter-hero-title">
+        <div class="hero-layered__halftone" aria-hidden="true"></div>
+        <div class="hero-layered__stack">
+          <div class="hero-layered__chapter-copy">
+            <p class="eyebrow">Weekend trips &middot; Nov 2026</p>
+            <div class="hero-layered__title-duo">
+              <h1 id="chapter-hero-title" class="hero-layered__title-fill">Beyond Dublin</h1>
+              <p class="hero-layered__title-outline" aria-hidden="true">Beyond Dublin</p>
+            </div>
+            <p>Galway is live. Belfast and Cork guides are on the way&mdash;open Galway in the index below.</p>
           </div>
-        </section>
-
-        <section class="block block--steps" id="tips">
-          <h2>Book in 3 steps</h2>
-          <ol class="steps">
-            <li class="steps__item"><div><h3 class="steps__title">Pick your day</h3><p class="aside-note">Off-peak is usually cheaper on Irish Rail.</p></div></li>
-            <li class="steps__item"><div><h3 class="steps__title">Buy online</h3><p class="aside-note">Save your ticket on your phone.</p></div></li>
-            <li class="steps__item"><div><h3 class="steps__title">Return trip</h3><p class="aside-note">Check last train/coach times&mdash;they run later on weekends but not all night.</p></div></li>
-          </ol>
-        </section>
-
-        <section class="block block--image">
-          <figure class="frame-polaroid">
-            <img src="assets/img/galway.jpg" alt="Galway city scene" width="800" height="600" />
-            <figcaption>Placeholder weekend snap&mdash;swap for your own ESN trip photos later.</figcaption>
+          <figure class="hero-layered__photo hero-layered__photo--arch">
+            <img src="assets/img/galway.jpg" alt="" width="800" height="1000" />
           </figure>
-        </section>
-
-        <section class="block block--heading" id="related">
-          <h2>More trips</h2>
-          <div class="destinations">
-            <article class="destination-card">
-              <img src="assets/img/belfast.jpg" alt="" width="800" height="600" />
-              <div class="destination-card__body"><h3>Belfast</h3><span class="badge badge--pill">Coming soon</span></div>
-            </article>
-            <article class="destination-card">
-              <img src="assets/img/cork.jpg" alt="" width="800" height="600" />
-              <div class="destination-card__body"><h3>Cork</h3><span class="badge badge--pill">Coming soon</span></div>
-            </article>
-            <a class="destination-card" href="transport.html">
-              <img src="assets/img/dublin-street.jpg" alt="" width="800" height="600" />
-              <div class="destination-card__body"><h3>Back to Dublin transport</h3></div>
-            </a>
+          <div class="hero-layered__stickers">
+            <span class="badge badge--burst">04</span>
+            <span class="sticker sticker--cyan">Train &middot; coach</span>
           </div>
-        </section>
+        </div>
+      </section>
+
+      <div class="guide-body" id="guide-content">
+        <div class="container guide-layout guide-layout--stack">
+          <div class="guide-main">
+            <section class="guide-index" aria-labelledby="beyond-index-title">
+              <div class="guide-index__key">
+                <h2 class="guide-index__key-title">Field guide key</h2>
+                <div class="guide-index__stamps" role="list">
+                  <span class="guide-index-stamp guide-index-stamp--train" role="listitem">Irish Rail</span>
+                  <span class="guide-index-stamp guide-index-stamp--coach" role="listitem">Coach</span>
+                  <span class="guide-index-stamp guide-index-stamp--weekend" role="listitem">Weekend trip</span>
+                  <span class="guide-index-stamp guide-index-stamp--soon" role="listitem">Coming soon</span>
+                </div>
+              </div>
+              <header class="guide-index__header">
+                <h2 id="beyond-index-title" class="guide-index__header-title">The index</h2>
+                <p class="guide-index__header-note">Placeholder times and prices&mdash;confirm before you travel.</p>
+              </header>
+
+              <div class="guide-sections">
+                <details class="guide-section" name="beyond-guide" id="galway">
+                  <summary class="guide-section__summary">
+                    <figure class="guide-index-photo">
+                      <span class="guide-index-photo__frame">
+                        <img src="assets/img/galway.jpg" alt="" width="600" height="750" />
+                      </span>
+                    </figure>
+                    <div class="guide-index-main">
+                      <span class="guide-section__num" aria-hidden="true">01</span>
+                      <div class="guide-section__head">
+                        <span class="guide-section__kicker">West coast</span>
+                        <h3 class="guide-section__title">Galway</h3>
+                      </div>
+                      <p class="guide-section__desc">Easiest first trip from Dublin&mdash;train or coach, book off-peak when you can.</p>
+                      <div class="guide-section__tags">
+                        <span class="guide-index-stamp guide-index-stamp--train">Train</span>
+                        <span class="guide-index-stamp guide-index-stamp--coach">Coach</span>
+                      </div>
+                    </div>
+                    <div class="guide-index-notes">
+                      <p class="guide-index-notes__title">Field notes:</p>
+                      <ul>
+                        <li>Heuston ~2 h 15&ndash;2 h 30 by rail</li>
+                        <li>Coach ~2 h 30&ndash;3 h from the city</li>
+                        <li>Book early for student deals</li>
+                      </ul>
+                    </div>
+                    <div class="guide-index-stat">
+                      <span class="guide-index-stat__label">Typical</span>
+                      <span class="guide-index-stat__circle" aria-hidden="true">2.5h</span>
+                      <span class="guide-index-stat__caption">From Dublin</span>
+                    </div>
+                  </summary>
+                  <div class="guide-section__panel-wrap">
+                    <div class="guide-section__panel">
+                      <p class="guide-section__lede">Weekend on the west coast. Compare train and bus, book ahead for student deals when you can. Placeholder copy&mdash;confirm times and prices before you travel.</p>
+                      <h3 class="guide-section__subtitle">Train vs coach</h3>
+                      <div class="choice-grid">
+                        <article class="choice-card">
+                          <span class="choice-card__tag choice-card__tag--fill">Train</span>
+                          <h3>Irish Rail</h3>
+                          <p>From Heuston Station. ~2 h 15&ndash;2 h 30. About &euro;15&ndash;25 online. Book early for cheaper off-peak.</p>
+                          <a class="choice-card__link" href="https://www.irishrail.ie/" rel="noopener noreferrer">irishrail.ie</a>
+                        </article>
+                        <article class="choice-card">
+                          <span class="choice-card__tag">Coach</span>
+                          <h3>Citylink / GoBus</h3>
+                          <p>From the city centre or airport coaches. ~2 h 30&ndash;3 h. About &euro;10&ndash;20 online. Often cheaper if you book ahead.</p>
+                          <a class="choice-card__link" href="https://www.citylink.ie/" rel="noopener noreferrer">citylink.ie</a>
+                        </article>
+                      </div>
+                      <h3 class="guide-section__subtitle">Book in 3 steps</h3>
+                      <ol class="steps">
+                        <li class="steps__item">
+                          <div>
+                            <h4 class="steps__title">Pick your day</h4>
+                            <p class="aside-note">Off-peak is usually cheaper on Irish Rail.</p>
+                          </div>
+                        </li>
+                        <li class="steps__item">
+                          <div>
+                            <h4 class="steps__title">Buy online</h4>
+                            <p class="aside-note">Save your ticket on your phone.</p>
+                          </div>
+                        </li>
+                        <li class="steps__item">
+                          <div>
+                            <h4 class="steps__title">Return trip</h4>
+                            <p class="aside-note">Check last train and coach times&mdash;later on weekends but not all night.</p>
+                          </div>
+                        </li>
+                      </ol>
+                      <nav class="key-links block block--key-links" aria-label="Galway trip official links">
+                        <a class="key-links__item" href="https://www.irishrail.ie/" rel="noopener noreferrer">Irish Rail timetables</a>
+                        <a class="key-links__item" href="https://www.citylink.ie/" rel="noopener noreferrer">Citylink</a>
+                        <a class="key-links__item" href="https://www.gobus.ie/" rel="noopener noreferrer">GoBus</a>
+                        <a class="key-links__item" href="transport.html">Back to Dublin transport</a>
+                      </nav>
+                    </div>
+                  </div>
+                </details>
+
+                <article class="guide-section guide-section--static" id="belfast">
+                  <div class="guide-section__summary" role="group" aria-label="Belfast">
+                    <figure class="guide-index-photo">
+                      <span class="guide-index-photo__frame guide-index-photo__frame--alt">
+                        <img src="assets/img/belfast.jpg" alt="" width="600" height="750" />
+                      </span>
+                    </figure>
+                    <div class="guide-index-main">
+                      <span class="guide-section__num" aria-hidden="true">02</span>
+                      <div class="guide-section__head">
+                        <span class="guide-section__kicker">Northern Ireland</span>
+                        <h3 class="guide-section__title">Belfast</h3>
+                      </div>
+                      <p class="guide-section__desc">Guide coming soon&mdash;train and coach options will go here.</p>
+                      <div class="guide-section__tags">
+                        <span class="guide-index-stamp guide-index-stamp--soon">Coming soon</span>
+                      </div>
+                    </div>
+                    <div class="guide-index-notes">
+                      <p class="guide-index-notes__title">Field notes:</p>
+                      <ul>
+                        <li>Full guide not written yet</li>
+                        <li>ESN may add a weekend route card</li>
+                        <li>Check Irish Rail for cross-border times</li>
+                      </ul>
+                    </div>
+                    <div class="guide-index-stat">
+                      <span class="guide-index-stat__label">Index</span>
+                      <span class="guide-index-stat__circle" aria-hidden="true">&mdash;</span>
+                      <span class="guide-index-stat__caption">TBC</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="guide-section guide-section--static" id="cork">
+                  <div class="guide-section__summary" role="group" aria-label="Cork">
+                    <figure class="guide-index-photo">
+                      <span class="guide-index-photo__frame">
+                        <img src="assets/img/cork.jpg" alt="" width="600" height="750" />
+                      </span>
+                    </figure>
+                    <div class="guide-index-main">
+                      <span class="guide-section__num" aria-hidden="true">03</span>
+                      <div class="guide-section__head">
+                        <span class="guide-section__kicker">South coast</span>
+                        <h3 class="guide-section__title">Cork</h3>
+                      </div>
+                      <p class="guide-section__desc">Guide coming soon&mdash;another easy break from Dublin.</p>
+                      <div class="guide-section__tags">
+                        <span class="guide-index-stamp guide-index-stamp--soon">Coming soon</span>
+                      </div>
+                    </div>
+                    <div class="guide-index-notes">
+                      <p class="guide-index-notes__title">Field notes:</p>
+                      <ul>
+                        <li>Full guide not written yet</li>
+                        <li>Bus &Eacute;ireann and rail both run south</li>
+                        <li>Watch this row for updates</li>
+                      </ul>
+                    </div>
+                    <div class="guide-index-stat">
+                      <span class="guide-index-stat__label">Index</span>
+                      <span class="guide-index-stat__circle" aria-hidden="true">&mdash;</span>
+                      <span class="guide-index-stat__caption">TBC</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </section>
+          </div>
+        </div>
       </div>
     </main>
-    <footer class="site-footer"><div class="container"><p style="color:rgba(255,255,255,.8)">Unofficial guide.</p></div></footer>
+
+    <footer class="site-footer"><div class="container"><p class="text-muted" style="color:rgba(255,255,255,.85)">Unofficial. Confirm times and prices before you travel.</p></div></footer>
     <script src="js/main.js" defer></script>
   </body>
 </html>

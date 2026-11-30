@@ -188,6 +188,128 @@
   opacity: 0.7;
 }
 
+/* Compact chapter hero (guide pages) — same language as home, shorter */
+
+.hero-layered--chapter {
+  min-height: clamp(7.25rem, 20vh, 11rem);
+}
+
+.hero-layered--chapter .hero-layered__stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-md) var(--space-lg);
+  min-height: inherit;
+}
+
+.hero-layered--chapter .hero-layered__stack > * {
+  grid-area: unset;
+}
+
+.hero-layered--chapter .hero-layered__chapter-copy {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2xs);
+  max-width: 22rem;
+  padding-inline: var(--space-sm);
+}
+
+.hero-layered--chapter .hero-layered__chapter-copy .eyebrow {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--color-cyan);
+}
+
+.hero-layered--chapter .hero-layered__chapter-copy > p:last-child {
+  margin: 0;
+  font-size: var(--text-xs);
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.hero-layered--chapter .hero-layered__title-duo {
+  display: grid;
+  grid-template-areas: "title";
+  place-items: center;
+  width: 100%;
+}
+
+.hero-layered--chapter .hero-layered__title-duo .hero-layered__title-fill,
+.hero-layered--chapter .hero-layered__title-duo .hero-layered__title-outline {
+  grid-area: title;
+  font-size: clamp(1.5rem, 5.5vw, 3rem);
+  line-height: 0.9;
+  justify-self: center;
+  align-self: center;
+  margin: 0;
+  padding-top: 0;
+  text-align: center;
+}
+
+.hero-layered--chapter .hero-layered__title-outline {
+  -webkit-text-stroke-width: 1.5px;
+}
+
+.hero-layered--chapter .hero-layered__photo--arch {
+  width: min(20vw, 5.75rem);
+  left: auto;
+  right: 18%;
+  bottom: 8%;
+  top: auto;
+  transform: rotate(-4deg);
+  opacity: 0.9;
+}
+
+.hero-layered--chapter .hero-layered__photo--polaroid {
+  display: none;
+}
+
+.hero-layered--chapter .hero-layered__stickers {
+  top: var(--space-2xs);
+  right: var(--space-sm);
+  gap: var(--space-2xs);
+  transform: scale(0.72);
+  transform-origin: top right;
+}
+
+.hero-layered--chapter .hero-layered__stickers .sticker--cyan {
+  display: none;
+}
+
+@media (max-width: 959px) {
+  .hero-layered--chapter {
+    min-height: clamp(7.5rem, 22vh, 10.5rem);
+  }
+
+  .hero-layered--chapter .hero-layered__title-duo .hero-layered__title-fill,
+  .hero-layered--chapter .hero-layered__title-duo .hero-layered__title-outline {
+    font-size: clamp(1.35rem, 9vw, 2.35rem);
+  }
+
+  .hero-layered--chapter .hero-layered__photo--arch {
+    right: 2%;
+    bottom: 12%;
+    width: 22vw;
+    max-width: 5rem;
+  }
+
+  .hero-layered--chapter .hero-layered__chapter-copy {
+    max-width: 18rem;
+  }
+
+  .hero-layered--chapter .hero-layered__stickers {
+    position: absolute;
+    flex-direction: column;
+    margin-top: 0;
+    transform: scale(0.65);
+  }
+}
+
 @media (max-width: 959px) {
   .hero-layered__photo--arch {
     left: auto;

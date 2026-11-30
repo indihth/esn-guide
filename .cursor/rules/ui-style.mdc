@@ -1,0 +1,23 @@
+---
+description: ESN guide default UI — typography, color, and sticker-shadow limits (not Sapphic index demos)
+globs: "{css/**/*.css,*.html,docs/**/*.md}"
+alwaysApply: false
+---
+
+# ESN guide UI (default)
+
+Full reference: [docs/ui-rules.md](../../docs/ui-rules.md)
+
+**Voice:** Paper field, ink borders, display headings, student-guide tone. **Not** the Sapphic field-file demos (`guide-index-sapphic.css`, index demo pages).
+
+## Sticker shadows (`--shadow-sticker`, `--shadow-sticker-sm`)
+
+Treat as rare emphasis. **Default: no shadow** — use `var(--border-ink)` only.
+
+**OK (1–2 per viewport):** home/chapter hero focal photos, one primary featured panel or card.
+
+**Never:** nav pills, `btn`, chips, tags, badges, stamps, steps, choice cards, key-links, stats, section summary icons, grids of equal cards.
+
+**Buttons/pills:** no sticker shadow at rest or hover; border + fill only.
+
+When editing existing CSS, prefer removing `box-shadow: var(--shadow-sticker*)` from routine components over adding new shadowed variants.

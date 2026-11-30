@@ -18,20 +18,46 @@
     </header>
     <main class="container section">
       <h1>Block pattern library</h1>
-      <p>Kirby block types and fields used in the newcomer guide.</p>
+      <p>Kirby block types for the newcomer guide. Pick by the job: a short note, a question list, a next step, a who-we-are, or a row of facts.</p>
       <div class="guide-layout" style="display:block">
         <nav class="blocks-catalog__nav" aria-label="Blocks">
-          <ul class="link-list">
+          <ul>
+            <li><a href="#guide-hero">guide-hero</a></li>
             <li><a href="#heading">heading</a></li>
             <li><a href="#text">text</a></li>
+            <li><a href="#note">note</a></li>
+            <li><a href="#text-columns">text-columns</a></li>
+            <li><a href="#definition">definition</a></li>
             <li><a href="#video">video</a></li>
             <li><a href="#resource-list">resource-list</a></li>
             <li><a href="#steps">steps</a></li>
+            <li><a href="#checklist">checklist</a></li>
+            <li><a href="#timeline">timeline</a></li>
+            <li><a href="#accordion">accordion</a></li>
+            <li><a href="#feature-cards">feature-cards</a></li>
             <li><a href="#callout">callout</a></li>
-            <li><a href="#planned">planned</a></li>
+            <li><a href="#choice-grid">choice-grid</a></li>
+            <li><a href="#key-links">key-links</a></li>
+            <li><a href="#quote">quote</a></li>
+            <li><a href="#stats">stats</a></li>
             <li><a href="#journey-compare">journey-compare</a></li>
+            <li><a href="#people">people</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#cta">cta</a></li>
+            <li><a href="#planned">planned</a></li>
           </ul>
         </nav>
+
+        <article class="blocks-catalog__example" id="guide-hero">
+          <h2>guide-hero (chapter pages)</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Variants</dt>
+            <dd><code>guide-header</code> &mdash; boxed sticker card. <code>hero-layered--chapter</code> &mdash; low band (~20vh; <a href="css/hero.css">hero.css</a>). <code>guide-hero--bleed-scrim</code> &mdash; 50/50 cyan + photo. Pair with <code>guide-body</code> under the hero.</dd>
+            <dt>Fields</dt>
+            <dd>chapter number, eyebrow, title, lead, meta, image, image frame (arch|polaroid)</dd>
+          </dl>
+          <p class="text-muted">Live: <a href="transport.html">transport.html</a> (<code>hero-layered--chapter</code>). Other heroes: <a href="transport-heroes.html">transport-heroes.html</a>.</p>
+        </article>
 
         <article class="blocks-catalog__example" id="heading">
           <h2>block--heading</h2>
@@ -47,12 +73,73 @@
           <section class="block block--text"><p>Short intro before resources.</p></section>
         </article>
 
+        <article class="blocks-catalog__example" id="note">
+          <h2>block--note</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>A small text block: a source line, a “last checked” note, or a caption that should not look like a warning.</dd>
+            <dt>Fields</dt>
+            <dd>eyebrow, text</dd>
+          </dl>
+          <aside class="block note-block">
+            <p class="eyebrow">Last checked</p>
+            <p>Fares and office hours move. This note is for autumn 2026. Open the official site before you buy a ticket or book a GP.</p>
+          </aside>
+        </article>
+
+        <article class="blocks-catalog__example" id="text-columns">
+          <h2>block--text-columns</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>Two short passages side by side, when a full card or a comparison table would be too heavy.</dd>
+            <dt>Fields</dt>
+            <dd>columns (eyebrow, text)</dd>
+          </dl>
+          <div class="block text-columns">
+            <div>
+              <p class="eyebrow">On campus</p>
+              <p>The library desk will point you at printing, lockers, and late opening. Ask there before you buy anything.</p>
+            </div>
+            <div>
+              <p class="eyebrow">In town</p>
+              <p>The pier is the long walk. Bring a coat. The wind off the harbour is not a rumour.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="blocks-catalog__example" id="definition">
+          <h2>block--definition</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>One piece of local jargon, spelled out in a line. Park it under the first mention of the term.</dd>
+            <dt>Fields</dt>
+            <dd>term, meta, text</dd>
+          </dl>
+          <div class="block definition">
+            <p class="definition__term">PPS number</p>
+            <p class="definition__meta">noun · personal public service</p>
+            <p>The number you need for work, tax, and some welfare. Apply after you arrive. A landlord who wants it before you have seen the room is a bad sign.</p>
+          </div>
+        </article>
+
         <article class="blocks-catalog__example" id="video">
           <h2>block--video</h2>
-          <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>youtube_id, start_seconds, title</dd></dl>
+          <dl class="blocks-catalog__fields">
+            <dt>Fields</dt>
+            <dd>youtube_id, start_seconds, title</dd>
+            <dt>Variants</dt>
+            <dd>Default full width. Add <code>video-facade--medium</code> (max 36rem) for players inside guide sections; pair with <code>video-facade-row</code> for two-up layouts.</dd>
+          </dl>
           <div class="video-facade block" data-video-facade data-youtube-id="z0k8zItYJI4">
             <img src="https://i.ytimg.com/vi/z0k8zItYJI4/hqdefault.jpg" alt="" width="480" height="360" />
             <button type="button" class="video-facade__play">Play</button>
+          </div>
+          <div class="video-facade-stack" style="margin-top: var(--space-lg)">
+            <div class="video-facade video-facade--medium block" data-video-facade data-youtube-id="z0k8zItYJI4">
+              <img src="https://i.ytimg.com/vi/z0k8zItYJI4/hqdefault.jpg" alt="" width="480" height="360" />
+              <button type="button" class="video-facade__play">Play (medium)</button>
+            </div>
+            <p class="video-facade__caption">Medium variant for accordion panels</p>
           </div>
         </article>
 
@@ -71,16 +158,208 @@
           <ol class="steps block"><li class="steps__item"><div><h3 class="steps__title">Step</h3><p>Detail</p></div></li></ol>
         </article>
 
+        <article class="blocks-catalog__example" id="checklist">
+          <h2>block--checklist</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>A flat list of things to bring or tick off. Not a sequence. Steps are for order; this is for a pocket list.</dd>
+            <dt>Fields</dt>
+            <dd>items (text)</dd>
+          </dl>
+          <ul class="block check-list">
+            <li>Passport or national ID</li>
+            <li>College acceptance letter</li>
+            <li>Proof of health insurance</li>
+            <li>A photo for the student card</li>
+            <li>Irish phone number, once you have a SIM</li>
+          </ul>
+        </article>
+
+        <article class="blocks-catalog__example" id="timeline">
+          <h2>block--timeline</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>When things happen across the first month. Mark one stage as current.</dd>
+            <dt>Fields</dt>
+            <dd>stages (when, title, text, current)</dd>
+          </dl>
+          <ol class="block stage-track">
+            <li>
+              <span class="stage-track__dot" aria-hidden="true"></span>
+              <span class="stage-track__when">Day 0</span>
+              <strong>Land</strong>
+              <p>Airport bus or Aircoach into the city. Keep the ticket until you know the refund rules.</p>
+            </li>
+            <li class="is-current">
+              <span class="stage-track__dot" aria-hidden="true"></span>
+              <span class="stage-track__when">Week 1</span>
+              <strong>Register</strong>
+              <p>College induction, student card photo, and the Student Leap application.</p>
+            </li>
+            <li>
+              <span class="stage-track__dot" aria-hidden="true"></span>
+              <span class="stage-track__when">Month 1</span>
+              <strong>Settle</strong>
+              <p>GP, bank, PPS appointment, and one ESN social so the city is not only errands.</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="blocks-catalog__example" id="accordion">
+          <h2>block--accordion</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>Questions most newcomers ask. The heading sits beside the rows on wide screens. Keep each answer to a few lines.</dd>
+            <dt>Fields</dt>
+            <dd>eyebrow, heading, items (question, answer)</dd>
+          </dl>
+          <section class="block accordion-block" aria-labelledby="accordion-title">
+            <div>
+              <p class="eyebrow">Before you ask</p>
+              <h3 class="accordion-block__title" id="accordion-title">Things people check first</h3>
+            </div>
+            <div class="accordion">
+              <details class="accordion__item" name="newcomer-faq" open>
+                <summary>Do I need a Leap Card on day one?</summary>
+                <p>No. A single ticket covers the first bus. Order the Student Leap once the college has given you a student number.</p>
+              </details>
+              <details class="accordion__item" name="newcomer-faq">
+                <summary>Where should I look for a room?</summary>
+                <p>Start with the college housing pages, then read the scam note on this guide. Pay nothing before you have seen the room, or a video call if you are still abroad.</p>
+              </details>
+              <details class="accordion__item" name="newcomer-faq">
+                <summary>Who do I talk to if I am stuck?</summary>
+                <p>A buddy for everyday questions: buses, welcome night, where to print. Student Counselling and the college support pages for anything heavier.</p>
+              </details>
+            </div>
+          </section>
+        </article>
+
+        <article class="blocks-catalog__example" id="feature-cards">
+          <h2>block--feature-cards</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>Three large cards when a chapter needs bigger choices than a route card: before you fly, the first days, the first month.</dd>
+            <dt>Fields</dt>
+            <dd>cards (number, title, text, link label, link url, color)</dd>
+          </dl>
+          <ul class="block feature-cards">
+            <li class="feature-card feature-card--cyan">
+              <span class="feature-card__num">01</span>
+              <h3>Before you fly</h3>
+              <p>Passport, acceptance letter, insurance, and a photo for the student card. Pack the documents in your cabin bag.</p>
+              <a href="campus.html">What to pack</a>
+            </li>
+            <li class="feature-card feature-card--magenta">
+              <span class="feature-card__num">02</span>
+              <h3>First 48 hours</h3>
+              <p>Get from the airport to Dún Laoghaire, find the campus gate, and eat something that is not from a vending machine.</p>
+              <a href="transport.html">Airport to campus</a>
+            </li>
+            <li class="feature-card feature-card--green">
+              <span class="feature-card__num">03</span>
+              <h3>First month</h3>
+              <p>GP, bank, PPS, and one social. The admin can wait a day. Do not leave all of it until reading week.</p>
+              <a href="campus.html">Campus services</a>
+            </li>
+          </ul>
+        </article>
+
         <article class="blocks-catalog__example" id="callout">
           <h2>block--callout</h2>
           <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>variant (tip|warning|info), title, text</dd></dl>
           <div class="callout callout--warning block block--callout"><h3 class="callout__title">Warning</h3><p>Example callout body.</p></div>
         </article>
 
-        <article class="blocks-catalog__example" id="planned">
-          <h2>block--planned</h2>
-          <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>title, items list</dd></dl>
-          <section class="block block--planned"><span class="badge badge--pill">Filming soon</span><h3>Coming resource</h3><p>Description of what ESN will add.</p></section>
+        <article class="blocks-catalog__example" id="choice-grid">
+          <h2>block--choice-grid</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>Three comparable options inside a guide section (routes, products). Badge, title, body, footer line.</dd>
+            <dt>Fields</dt>
+            <dd>choices (badge, title, text, footer)</dd>
+          </dl>
+          <div class="choice-grid block">
+            <article class="choice-card">
+              <span class="choice-card__tag choice-card__tag--fill">Coach</span>
+              <h3>Option A</h3>
+              <p>Short description.</p>
+              <a class="choice-card__link" href="#">Footer link</a>
+            </article>
+            <article class="choice-card">
+              <span class="choice-card__tag">To the city</span>
+              <h3>Option B</h3>
+              <p>Short description.</p>
+              <a class="choice-card__link" href="#">Footer link</a>
+            </article>
+            <article class="choice-card">
+              <span class="choice-card__tag">Budget</span>
+              <h3>Option C</h3>
+              <p>Short description.</p>
+              <a class="choice-card__link" href="#">Footer link</a>
+            </article>
+          </div>
+        </article>
+
+        <article class="blocks-catalog__example" id="key-links">
+          <h2>block--key-links</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>Official URLs at the end of a section. Always external, arrow suffix, wraps on small screens.</dd>
+            <dt>Fields</dt>
+            <dd>items (label, url)</dd>
+          </dl>
+          <nav class="key-links block block--key-links" aria-label="Example official links">
+            <a class="key-links__item" href="https://www.transportforireland.ie/" rel="noopener noreferrer">TFI home</a>
+            <a class="key-links__item" href="https://leapcard.ie/" rel="noopener noreferrer">Leap Card</a>
+          </nav>
+        </article>
+
+        <article class="blocks-catalog__example" id="quote">
+          <h2>block--quote</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>One student voice inside a chapter. Quieter than the green pullquote sticker.</dd>
+            <dt>Fields</dt>
+            <dd>quote, attribution, meta</dd>
+          </dl>
+          <figure class="block quote-block">
+            <blockquote>
+              <p>My buddy met me off the DART and walked me to the wrong building first. We still found the library, and I knew who to text the next morning.</p>
+            </blockquote>
+            <figcaption>
+              <span class="quote-block__mark" aria-hidden="true">B</span>
+              <span>Buddy<span class="quote-block__meta">ESN IADT · Welcome week</span></span>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="blocks-catalog__example" id="stats">
+          <h2>block--stats</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>A strip of figures that orient someone fast: how many chapters, how long a fare lasts, how far the walk is.</dd>
+            <dt>Fields</dt>
+            <dd>items (value, label)</dd>
+          </dl>
+          <dl class="block stat-row">
+            <div>
+              <dt>Chapters in this guide</dt>
+              <dd>4</dd>
+            </div>
+            <div>
+              <dt>Minutes on one Leap fare</dt>
+              <dd>90</dd>
+            </div>
+            <div>
+              <dt>Campus on Kill Avenue</dt>
+              <dd>1</dd>
+            </div>
+            <div>
+              <dt>Minute walk from the DART</dt>
+              <dd>15</dd>
+            </div>
+          </dl>
         </article>
 
         <article class="blocks-catalog__example" id="journey-compare">
@@ -90,6 +369,89 @@
             <div class="journey-compare__col"><h3>Option A</h3><p>Placeholder</p></div>
             <div class="journey-compare__col journey-compare__col--highlight"><h3>Option B</h3><p>Placeholder</p></div>
           </div>
+        </article>
+
+        <article class="blocks-catalog__example" id="people">
+          <h2>block--people</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>Who runs the section. Roles and what they actually help with. No essay.</dd>
+            <dt>Fields</dt>
+            <dd>eyebrow, heading, people (mark, role, help)</dd>
+          </dl>
+          <section class="block people">
+            <header class="people__header">
+              <p class="eyebrow">Who you will meet</p>
+              <h3>The board, in short.</h3>
+            </header>
+            <ul class="people__grid">
+              <li>
+                <span class="people__mark" aria-hidden="true">P</span>
+                <p class="people__role">President</p>
+                <p class="people__help">Section plans, college contacts, and welcome week.</p>
+              </li>
+              <li>
+                <span class="people__mark people__mark--magenta" aria-hidden="true">E</span>
+                <p class="people__role">Events</p>
+                <p class="people__help">Socials, trips, and the poster that appears the week before.</p>
+              </li>
+              <li>
+                <span class="people__mark people__mark--green" aria-hidden="true">B</span>
+                <p class="people__role">Buddy lead</p>
+                <p class="people__help">Pairs newcomers with a student who already knows the DART.</p>
+              </li>
+              <li>
+                <span class="people__mark people__mark--orange" aria-hidden="true">C</span>
+                <p class="people__role">Communications</p>
+                <p class="people__help">WhatsApp, Instagram, and the message when a plan changes.</p>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <article class="blocks-catalog__example" id="about">
+          <h2>block--about</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>Open a chapter with who this is for. Photo on one side, two short paragraphs on the other.</dd>
+            <dt>Fields</dt>
+            <dd>eyebrow, title, body, image, caption</dd>
+          </dl>
+          <section class="block about-block">
+            <div>
+              <p class="eyebrow">The section</p>
+              <h3 class="about-block__title">Students, looking out for the next ones.</h3>
+              <p>ESN IADT Global is the Erasmus Student Network section at IADT, on Kill Avenue in Dún Laoghaire.</p>
+              <p>We run the welcome, the buddy programme, and this guide. Official rules still live on the college and government sites. We link to them instead of rewriting them.</p>
+            </div>
+            <figure class="frame-polaroid">
+              <img src="assets/img/library.jpg" alt="Library shelves" width="1200" height="750" />
+              <figcaption>Campus, Kill Avenue</figcaption>
+            </figure>
+          </section>
+        </article>
+
+        <article class="blocks-catalog__example" id="cta">
+          <h2>block--cta</h2>
+          <dl class="blocks-catalog__fields">
+            <dt>Use</dt>
+            <dd>One next step at the end of a section. Big line on the left, a sentence and a button on the right.</dd>
+            <dt>Fields</dt>
+            <dd>title, text, button label, button url</dd>
+          </dl>
+          <section class="block cta-band">
+            <h3 class="cta-band__title">Stuck between the airport and campus?</h3>
+            <div>
+              <p>A buddy can point you at the right bus, the Leap queue, and the welcome night.</p>
+              <a class="btn" href="https://www.esn.org" rel="noopener noreferrer">Ask a buddy</a>
+            </div>
+          </section>
+        </article>
+
+        <article class="blocks-catalog__example" id="planned">
+          <h2>block--planned</h2>
+          <dl class="blocks-catalog__fields"><dt>Fields</dt><dd>title, items list</dd></dl>
+          <section class="block block--planned"><span class="badge badge--pill">Filming soon</span><h3>Coming resource</h3><p>Description of what ESN will add.</p></section>
         </article>
       </div>
     </main>

@@ -102,6 +102,7 @@
   --radius-arch: 50% 50% 0 0 / 40% 40% 0 0;
 
   --border-ink: 3px solid var(--color-ink);
+  /* Sticker shadows: max 1–2 per viewport (hero photos, one featured block). See docs/ui-rules.md */
   --shadow-sticker: 6px 6px 0 var(--color-ink);
   --shadow-sticker-sm: 4px 4px 0 var(--color-ink);
 

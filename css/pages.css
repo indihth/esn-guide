@@ -26,6 +26,22 @@
   }
 }
 
+.hero-demo-bar {
+  margin: 0;
+  padding: var(--space-sm) var(--space-lg);
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-align: center;
+  background: var(--color-magenta);
+  color: #fff;
+  border-bottom: var(--border-ink);
+}
+
+.hero-demo-bar a {
+  color: #fff;
+}
+
 .page-transport .chapter-hero .fact-strip {
   padding: var(--space-lg) 0 0;
   color: #fff;
